@@ -120,9 +120,10 @@ python typing_speed_analyzer.py
 
 ## 📸 Screenshots
 
-<img src="https://github.com/user-attachments/assets/9f9be891-eebf-4225-85a8-210de02a986e" />
-<img src="https://github.com/user-attachments/assets/180e9b05-49db-4848-b5c2-4dd27e6431a2" />
-
+<p align="center">
+<img src="https://github.com/user-attachments/assets/9f9be891-eebf-4225-85a8-210de02a986e" width="45%"/>
+<img src="https://github.com/user-attachments/assets/180e9b05-49db-4848-b5c2-4dd27e6431a2" width="45%" />
+</p>
 
 ---
 
